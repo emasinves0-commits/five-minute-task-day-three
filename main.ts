@@ -3,9 +3,9 @@ import { dirname } from "node:path";
 
 const MAX_CHARS = 160;
 
-// The joke: the estimate has survived so long it has become a landmark.
+// The joke: the blown estimate gets rebranded with corporate polish.
 const line =
-  "Day three of my five-minute task, and the original estimate is now eligible for a plaque.";
+  "Day three, and I've stopped calling it five minutes; I call it \"the founding estimate\" now.";
 
 if (line.length < 1 || line.length > MAX_CHARS) {
   throw new Error(`entry must be 1-${MAX_CHARS} characters, got ${line.length}`);
