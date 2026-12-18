@@ -10,7 +10,7 @@ reached day three, built for the make.fun bounty
 
 The program writes its single line to `/output/entry.txt`:
 
-> Day three of my five-minute task, and the original estimate is now eligible for a plaque.
+> Day three, and I've stopped calling it five minutes; I call it "the founding estimate" now.
 
 ## Run
 
